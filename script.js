@@ -12,7 +12,6 @@ const cartContainer = document.getElementById("cart");
 const statsContainer = document.getElementById("stats");
 const loading = document.getElementById("loading");
 
-// ================= FETCH PRODUCTS =================
 fetch(apiURL)
     .then((response) => response.json())
     .then((data) => {
@@ -61,7 +60,6 @@ fetch(apiURL)
         }
     });
 
-// ================= DISPLAY =================
 function displayProducts(productList) {
 
     console.log("Displaying Products:");
@@ -96,21 +94,18 @@ function displayProducts(productList) {
     });
 }
 
-// ================= FILTER =================
 function filterProducts() {
     const searchValue = searchInput.value.toLowerCase().trim();
     const category = categoryFilter.value;
 
     let filteredProducts = products;
 
-    // Filter by category
     if (category !== "all") {
         filteredProducts = filteredProducts.filter(
             (product) => product.category === category
         );
     }
 
-    // Filter by search
     if (searchValue !== "") {
         filteredProducts = filteredProducts.filter(
             (product) =>
@@ -122,18 +117,14 @@ function filterProducts() {
     console.log("Filtered Products:");
     console.table(filteredProducts);
 
-    // Update product cards
     displayProducts(filteredProducts);
 
-    // Update statistics based on filtered data
     showStatistics(filteredProducts);
 }
 searchInput.addEventListener("input", filterProducts);
 categoryFilter.addEventListener("change", filterProducts);
-// ================= STATISTICS =================
 function showStatistics(data) {
 
-    // Handle empty results
     if (data.length === 0) {
         statsContainer.innerHTML = `
             <div class="stat-card">
@@ -203,7 +194,6 @@ function showStatistics(data) {
         </div>
     `;
 }
-// ================= ADD CART =================
 function addToCart(id) {
 
     const product =
@@ -222,7 +212,6 @@ function addToCart(id) {
     updateCart();
 }
 
-// ================= REMOVE CART =================
 function removeFromCart(id) {
 
     let removed = false;
@@ -246,7 +235,6 @@ function removeFromCart(id) {
     updateCart();
 }
 
-// ================= UPDATE CART =================
 function updateCart() {
 
     cartCount.innerText =

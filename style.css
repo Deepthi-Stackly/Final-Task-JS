@@ -1,5 +1,4 @@
 
-/* Modern Font */
 @import url("https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&display=swap");
 
 *{
@@ -16,7 +15,6 @@ body{
     min-height:100vh;
 }
 
-/* Heading */
 h1{
     text-align:center;
     font-size:2.8rem;
@@ -26,7 +24,6 @@ h1{
     letter-spacing:1px;
 }
 
-/* Search & Filter */
 .controls{
     display:flex;
     justify-content:center;
@@ -54,7 +51,6 @@ select:focus{
     box-shadow:0 0 12px rgba(139,92,246,0.2);
 }
 
-/* Cart Badge */
 .cart-box{
     background:#8b5cf6;
     color:#fff;
@@ -64,7 +60,6 @@ select:focus{
     box-shadow:0 8px 18px rgba(139,92,246,0.25);
 }
 
-/* Statistics */
 .stats{
     display:grid;
     grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
@@ -96,14 +91,12 @@ select:focus{
     color:#374151;
 }
 
-/* Product Grid */
 .product-container{
     display:grid;
     grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
     gap:25px;
 }
 
-/* Product Cards */
 .card{
     background:#ffffff;
     border-radius:20px;
@@ -140,7 +133,6 @@ select:focus{
     margin:6px 0;
 }
 
-/* Buttons */
 button{
     margin-top:12px;
     background:#f59e0b;
@@ -167,7 +159,6 @@ button:hover{
     background:#dc2626;
 }
 
-/* Cart */
 .cart-section{
     margin-top:40px;
 }
@@ -188,7 +179,6 @@ button:hover{
     font-weight:600;
 }
 
-/* Empty Message */
 .empty-message{
     background:#ffffff;
     border:2px dashed #d1d5db;
@@ -198,7 +188,6 @@ button:hover{
     color:#6b7280;
 }
 
-/* Loading */
 #loading{
     text-align:center;
     color:#8b5cf6;
@@ -207,7 +196,6 @@ button:hover{
     margin-bottom:20px;
 }
 
-/* Responsive */
 @media(max-width:768px){
 
     body{
